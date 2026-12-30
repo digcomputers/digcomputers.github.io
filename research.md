@@ -22,7 +22,7 @@ permalink: /research/
         time-sensitive, and difficult to interpret. We are exploring systems that
         connect evidence from documents and data, identify relevant trends, and
         produce reviewable forecasts. The approach combines prediction with source
-        traceability, uncertainty, and human verification—aiming toward AI tools
+        traceability, uncertainty, and human verification - aiming toward AI tools
         that help people understand what may happen next.
       </p>
     </article>
