@@ -1,1 +1,1 @@
-# digcomputers.github.io
+# digcomputers.com
