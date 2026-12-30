@@ -39,7 +39,6 @@ main {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid var(--line);
 }
 
 .brand {
@@ -132,7 +131,6 @@ button:focus-visible {
   grid-template-columns: 1.08fr 0.92fr;
   align-items: center;
   gap: 64px;
-  border-bottom: 1px solid var(--line);
   overflow: hidden;
 }
 
@@ -215,6 +213,74 @@ button:focus-visible {
   overflow: hidden;
 }
 
+.forecast-viz {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.forecast-grid path {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 1;
+  opacity: 0.45;
+}
+
+.forecast-band {
+  fill: var(--cyan);
+  opacity: 0.12;
+}
+
+.forecast-line {
+  fill: none;
+  stroke: var(--cyan);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw-forecast 4s ease-out forwards;
+}
+
+.forecast-probe {
+  fill: var(--amber);
+  animation: probe-track 8s linear infinite;
+  animation-delay: 4s;
+  animation-fill-mode: both;
+}
+
+@keyframes draw-forecast {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes probe-track {
+  0.00% { transform: translate(40px, 250px); }
+  4.17% { transform: translate(56.7px, 215px); }
+  8.33% { transform: translate(73.3px, 189.4px); }
+  12.50% { transform: translate(90px, 180px); }
+  16.67% { transform: translate(106.7px, 189.4px); }
+  20.83% { transform: translate(123.3px, 215px); }
+  25.00% { transform: translate(140px, 250px); }
+  29.17% { transform: translate(156.7px, 285px); }
+  33.33% { transform: translate(173.3px, 310.6px); }
+  37.50% { transform: translate(190px, 320px); }
+  41.67% { transform: translate(206.7px, 310.6px); }
+  45.83% { transform: translate(223.3px, 285px); }
+  50.00% { transform: translate(240px, 250px); }
+  54.17% { transform: translate(256.7px, 215px); }
+  58.33% { transform: translate(273.3px, 189.4px); }
+  62.50% { transform: translate(290px, 180px); }
+  66.67% { transform: translate(306.7px, 189.4px); }
+  70.83% { transform: translate(323.3px, 215px); }
+  75.00% { transform: translate(340px, 250px); }
+  79.17% { transform: translate(356.7px, 285px); }
+  83.33% { transform: translate(373.3px, 310.6px); }
+  87.50% { transform: translate(390px, 320px); }
+  91.67% { transform: translate(406.7px, 310.6px); }
+  95.83% { transform: translate(423.3px, 285px); }
+  100.00% { transform: translate(440px, 250px); }
+}
+
 .hud {
   position: absolute;
   left: 32px;
@@ -248,7 +314,6 @@ button:focus-visible {
 
 .section {
   padding: 92px 0;
-  border-bottom: 1px solid var(--line);
 }
 
 .card-grid {
@@ -329,7 +394,6 @@ button:focus-visible {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  border-bottom: 1px solid var(--line);
 }
 
 .page-header h1 {
@@ -345,14 +409,11 @@ button:focus-visible {
   line-height: 1.55;
 }
 
-.project-list { border-top: 1px solid var(--line); }
-
 .project {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 60px;
   align-items: start;
-  border-bottom: 1px solid var(--line);
   padding: 38px 0;
 }
 
@@ -405,7 +466,6 @@ button:focus-visible {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-top: 1px solid var(--line);
 }
 
 .site-footer p {
@@ -481,5 +541,13 @@ button:focus-visible {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+  .forecast-line {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  .forecast-probe {
+    animation: none;
+    transform: translate(40px, 250px);
   }
 }
