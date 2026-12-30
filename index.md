@@ -5,15 +5,31 @@ permalink: /
 ---
 
 <section class="hero">
-  <p class="eyebrow">DiG Computers AI Lab</p>
-  <h1>AI research with a practical focus.</h1>
-  <p class="hero-copy">
-    DiG Computers develops software and conducts research across applied AI,
-    information retrieval, and intelligent automation.
-  </p>
-  <div class="actions">
-    <a class="button primary" href="{{ '/research/' | relative_url }}">View research</a>
-    <a class="button" href="{{ '/contact/' | relative_url }}">Get updates</a>
+  <div class="hero-copy-block">
+    <p class="eyebrow">DiG Computers / AI Lab</p>
+    <h1>AI research with a practical focus.</h1>
+    <p class="hero-copy">
+      DiG Computers develops software and conducts research across applied AI,
+      information retrieval, and intelligent automation.
+    </p>
+    <div class="actions">
+      <a class="button primary" href="{{ '/research/' | relative_url }}">View research</a>
+      <a class="button" href="{{ '/contact/' | relative_url }}">Get updates</a>
+    </div>
+  </div>
+  <div class="cockpit-window" role="img" aria-label="Stylized spacecraft cockpit interface">
+    <div class="hud">
+      <div class="hud-card">
+        <span class="hud-label">System</span>
+        <strong>RESEARCH</strong>
+        <span>Active / monitoring</span>
+      </div>
+      <div class="hud-card">
+        <span class="hud-label">Vector</span>
+        <strong>FORWARD</strong>
+        <span>Evidence + forecast</span>
+      </div>
+    </div>
   </div>
 </section>
 
