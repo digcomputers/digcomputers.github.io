@@ -205,19 +205,18 @@ button:focus-visible {
 }
 
 .cockpit-window {
-  position: relative;
-  height: 430px;
+  display: flex;
+  flex-direction: column;
   border: 1px solid var(--line);
-  border-radius: 120px 120px 18px 18px;
+  border-radius: 40px 40px 12px 12px;
   background: #070d13;
   overflow: hidden;
 }
 
 .forecast-viz {
-  position: absolute;
-  inset: 0;
+  display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
 }
 
 .forecast-grid path {
@@ -225,70 +224,64 @@ button:focus-visible {
   stroke: var(--line);
   stroke-width: 1;
   opacity: 0.45;
+  animation: reveal 1.2s ease both;
 }
 
 .forecast-band {
   fill: var(--cyan);
   opacity: 0.12;
+  animation: reveal 1.2s ease 0.4s both;
+}
+
+.forecast-line,
+.forecast-trail {
+  fill: none;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
 }
 
 .forecast-line {
-  fill: none;
   stroke: var(--cyan);
   stroke-width: 3;
-  stroke-linecap: round;
-  stroke-dasharray: 1;
   stroke-dashoffset: 1;
-  animation: draw-forecast 4s ease-out forwards;
+  animation: draw-forecast 6s cubic-bezier(0.45, 0, 0.55, 1) forwards;
 }
 
-.forecast-probe {
+.forecast-trail {
+  stroke: var(--cyan-strong);
+  stroke-width: 5;
+  stroke-dasharray: 0.15 2;
+  opacity: 0.7;
+}
+
+.probe-core {
   fill: var(--amber);
-  animation: probe-track 8s linear infinite;
-  animation-delay: 4s;
-  animation-fill-mode: both;
+  stroke: var(--black);
+  stroke-width: 2;
+}
+
+.probe-pulse {
+  fill: var(--amber);
+  opacity: 0;
 }
 
 @keyframes draw-forecast {
   to { stroke-dashoffset: 0; }
 }
 
-@keyframes probe-track {
-  0.00% { transform: translate(40px, 250px); }
-  4.17% { transform: translate(56.7px, 215px); }
-  8.33% { transform: translate(73.3px, 189.4px); }
-  12.50% { transform: translate(90px, 180px); }
-  16.67% { transform: translate(106.7px, 189.4px); }
-  20.83% { transform: translate(123.3px, 215px); }
-  25.00% { transform: translate(140px, 250px); }
-  29.17% { transform: translate(156.7px, 285px); }
-  33.33% { transform: translate(173.3px, 310.6px); }
-  37.50% { transform: translate(190px, 320px); }
-  41.67% { transform: translate(206.7px, 310.6px); }
-  45.83% { transform: translate(223.3px, 285px); }
-  50.00% { transform: translate(240px, 250px); }
-  54.17% { transform: translate(256.7px, 215px); }
-  58.33% { transform: translate(273.3px, 189.4px); }
-  62.50% { transform: translate(290px, 180px); }
-  66.67% { transform: translate(306.7px, 189.4px); }
-  70.83% { transform: translate(323.3px, 215px); }
-  75.00% { transform: translate(340px, 250px); }
-  79.17% { transform: translate(356.7px, 285px); }
-  83.33% { transform: translate(373.3px, 310.6px); }
-  87.50% { transform: translate(390px, 320px); }
-  91.67% { transform: translate(406.7px, 310.6px); }
-  95.83% { transform: translate(423.3px, 285px); }
-  100.00% { transform: translate(440px, 250px); }
+@keyframes reveal {
+  from { opacity: 0; }
 }
 
 .hud {
-  position: absolute;
-  left: 32px;
-  right: 32px;
-  top: 34px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;
+  padding: 28px 28px 16px;
+}
+
+.hud .hud-label {
+  margin-bottom: 8px;
 }
 
 .hud-card {
@@ -500,7 +493,7 @@ button:focus-visible {
 
   .hero {
     min-height: auto;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 34px;
     padding: 64px 0;
   }
@@ -509,9 +502,8 @@ button:focus-visible {
   .page-header h1 { font-size: 46px; }
   .hero-copy { font-size: 17px; }
   .actions { flex-direction: column; align-items: stretch; }
-  .cockpit-window { height: 280px; }
-  .hud { left: 22px; right: 22px; top: 22px; }
-  .hud-card { min-height: 76px; }
+  .hud { padding: 20px 20px 12px; gap: 12px; }
+  .hud-card { min-height: 0; }
 
   .section { padding: 64px 0; }
   .card-grid,
@@ -542,12 +534,16 @@ button:focus-visible {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+  .forecast-grid path,
+  .forecast-band {
+    animation: none;
+  }
   .forecast-line {
     animation: none;
     stroke-dashoffset: 0;
   }
+  .forecast-trail,
   .forecast-probe {
-    animation: none;
-    transform: translate(40px, 250px);
+    display: none;
   }
 }
