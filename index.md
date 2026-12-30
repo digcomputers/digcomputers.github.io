@@ -62,22 +62,19 @@ permalink: /
 </section>
 
 <section class="section">
-  <p class="section-label">01 / Areas of work</p>
+  <p class="section-label">Areas of work</p>
   <div class="card-grid">
     <article class="card">
-      <span class="card-number">01</span>
       <h2>Applied AI</h2>
-      <p>Software experiments using language models and structured data.</p>
+      <p>Prototypes that use language models and structured data to support specific tasks.</p>
     </article>
     <article class="card">
-      <span class="card-number">02</span>
       <h2>Intelligent workflows</h2>
-      <p>Tools that reduce repetitive work and keep people in control.</p>
+      <p>Tools that cut repetitive work while people stay in control of decisions.</p>
     </article>
     <article class="card">
-      <span class="card-number">03</span>
       <h2>Information systems</h2>
-      <p>Research in retrieval, document understanding, and knowledge organization.</p>
+      <p>Research on retrieval, document understanding, and knowledge organization.</p>
     </article>
   </div>
 </section>

@@ -344,15 +344,6 @@ button:focus-visible {
   background: var(--panel);
 }
 
-.card-number {
-  display: block;
-  margin-bottom: 78px;
-  color: var(--accent);
-  font-family: "SFMono-Regular", Consolas, monospace;
-  font-size: 12px;
-  font-weight: 800;
-}
-
 .card h2 {
   margin: 0 0 12px;
   font-size: 22px;
@@ -532,7 +523,6 @@ button:focus-visible {
   .project,
   .contact-grid { grid-template-columns: 1fr; }
   .card { min-height: 220px; }
-  .card-number { margin-bottom: 46px; }
   .split { gap: 24px; }
 
   .cta {
