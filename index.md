@@ -17,7 +17,7 @@ permalink: /
       <a class="button" href="{{ '/contact/' | relative_url }}">Get updates</a>
     </div>
   </div>
-  <div class="cockpit-window" role="img" aria-label="Stylized spacecraft cockpit interface">
+  <div class="cockpit-window">
     <div class="hud">
       <div class="hud-card">
         <span class="hud-label">System</span>
