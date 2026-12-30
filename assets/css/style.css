@@ -1,14 +1,17 @@
 :root {
-  --black: #05080d;
-  --panel: #0b1119;
-  --panel-2: #101923;
-  --line: #6b8196;
-  --line-bright: #7ea6bd;
-  --text: #f4f7f8;
-  --muted: #b9c6cf;
-  --cyan: #70d9ff;
-  --cyan-strong: #9ae7ff;
-  --amber: #ffd17a;
+  /* Logo palette: blue #0102fb, red #fd0200, black. Text uses tints that pass AAA. */
+  --black: #000000;
+  --panel: #070714;
+  --panel-2: #0d0d24;
+  --line: #7a7fb0;
+  --line-bright: #9ea3d6;
+  --text: #f5f6ff;
+  --muted: #c5c8e6;
+  --brand: #0102fb;
+  --brand-light: #6f73ff;
+  --accent: #8f9bff;
+  --accent-strong: #b3bcff;
+  --signal: #fd0200;
   --focus: #ffffff;
 }
 
@@ -94,8 +97,8 @@ nav a.active::before {
   right: 10px;
   bottom: 3px;
   height: 2px;
-  background: var(--cyan);
-  box-shadow: 0 0 8px var(--cyan);
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--brand-light);
 }
 
 .nav-contact {
@@ -141,7 +144,7 @@ button:focus-visible {
 .project-type,
 .hud-label {
   margin: 0 0 18px;
-  color: var(--cyan);
+  color: var(--accent);
   font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   font-size: 12px;
   font-weight: 800;
@@ -186,22 +189,22 @@ button:focus-visible {
 }
 
 .button.primary {
-  border-color: var(--cyan);
-  color: var(--black);
-  background: var(--cyan);
-  box-shadow: 0 0 24px rgba(112, 217, 255, 0.12);
+  border-color: var(--brand);
+  color: #ffffff;
+  background: var(--brand);
+  box-shadow: 0 0 24px rgba(1, 2, 251, 0.35);
 }
 
 .button:hover {
-  border-color: var(--cyan-strong);
+  border-color: var(--accent-strong);
   color: var(--text);
   background: var(--panel-2);
 }
 
 .button.primary:hover {
-  border-color: var(--cyan-strong);
+  border-color: var(--accent-strong);
   color: var(--black);
-  background: var(--cyan-strong);
+  background: var(--accent-strong);
 }
 
 .cockpit-window {
@@ -209,7 +212,7 @@ button:focus-visible {
   flex-direction: column;
   border: 1px solid var(--line);
   border-radius: 40px 40px 12px 12px;
-  background: #070d13;
+  background: var(--panel);
   overflow: hidden;
 }
 
@@ -228,8 +231,8 @@ button:focus-visible {
 }
 
 .forecast-band {
-  fill: var(--cyan);
-  opacity: 0.12;
+  fill: var(--brand-light);
+  opacity: 0.16;
   animation: reveal 1.2s ease 0.4s both;
 }
 
@@ -241,27 +244,27 @@ button:focus-visible {
 }
 
 .forecast-line {
-  stroke: var(--cyan);
+  stroke: var(--brand-light);
   stroke-width: 3;
   stroke-dashoffset: 1;
   animation: draw-forecast 6s cubic-bezier(0.45, 0, 0.55, 1) forwards;
 }
 
 .forecast-trail {
-  stroke: var(--cyan-strong);
+  stroke: var(--accent-strong);
   stroke-width: 5;
   stroke-dasharray: 0.15 2;
   opacity: 0.7;
 }
 
 .probe-core {
-  fill: var(--amber);
-  stroke: var(--black);
+  fill: var(--signal);
+  stroke: var(--text);
   stroke-width: 2;
 }
 
 .probe-pulse {
-  fill: var(--amber);
+  fill: var(--signal);
   opacity: 0;
 }
 
@@ -326,7 +329,7 @@ button:focus-visible {
 .card-number {
   display: block;
   margin-bottom: 78px;
-  color: var(--cyan);
+  color: var(--accent);
   font-family: "SFMono-Regular", Consolas, monospace;
   font-size: 12px;
   font-weight: 800;
