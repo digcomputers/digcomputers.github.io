@@ -6,40 +6,24 @@ permalink: /research/
 
 <header class="page-header">
   <p class="eyebrow">Research &amp; Development</p>
-  <h1>Current areas of exploration.</h1>
-  <p>Our research is at an early stage. These projects are internal areas of investigation, not product announcements.</p>
+  <h1>Predictive AI grounded in evidence.</h1>
+  <p>Research in progress; no product is currently announced.</p>
 </header>
 
 <section class="section">
   <div class="project-list">
     <article class="project">
       <div>
-        <p class="project-type">AI Systems</p>
-        <h2>Task assistants</h2>
+        <p class="project-type">Research abstract</p>
+        <h2>From changing information to forward-looking decisions</h2>
       </div>
       <p>
-        Investigating how assistants can work within defined tasks, use relevant
-        context, and show their sources.
-      </p>
-    </article>
-    <article class="project">
-      <div>
-        <p class="project-type">Knowledge</p>
-        <h2>Retrieval and understanding</h2>
-      </div>
-      <p>
-        Studying document retrieval and methods for organizing information
-        across text and structured data.
-      </p>
-    </article>
-    <article class="project">
-      <div>
-        <p class="project-type">Automation</p>
-        <h2>Reliable workflows</h2>
-      </div>
-      <p>
-        Testing AI-supported workflows with visible steps, validation,
-        and user review points.
+        Future decisions increasingly depend on information that is fragmented,
+        time-sensitive, and difficult to interpret. We are exploring systems that
+        connect evidence from documents and data, identify relevant trends, and
+        produce reviewable forecasts. The approach combines prediction with source
+        traceability, uncertainty, and human verification—aiming toward AI tools
+        that help people understand what may happen next.
       </p>
     </article>
   </div>
