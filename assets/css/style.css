@@ -222,14 +222,6 @@ button:focus-visible {
   height: auto;
 }
 
-.forecast-grid path {
-  fill: none;
-  stroke: var(--line);
-  stroke-width: 1;
-  opacity: 0.45;
-  animation: reveal 1.2s ease both;
-}
-
 .forecast-axis {
   animation: reveal 1s ease 1.8s both;
 }
@@ -567,7 +559,6 @@ button:focus-visible {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-  .forecast-grid path,
   .forecast-band {
     animation: none;
   }
